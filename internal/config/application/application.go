@@ -33,7 +33,7 @@ func New(
 		CaseSensitive:   true,
 		StrictRouting:   true,
 		ErrorHandler:    errorHandler.Handle,
-		AppName:         config.Get("APP_NAME", "Gateway"),
+		AppName:         config.Get("APP_NAME", "Figate"),
 	})
 
 	app.Use(requestid.New())
